@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Complete Layout</title>
+<style>
+body { margin: 0; font-family: Arial; }
+
+header, footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+nav {
+    background: gray;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.container {
+    display: flex;
+}
+
+aside {
+    width: 25%;
+    background: lightgray;
+    padding: 10px;
+}
+
+main {
+    width: 75%;
+    padding: 10px;
+}
+</style>
+</head>
+<body>
+
+<header>My Website</header>
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="container">
+<aside>Sidebar</aside>
+<main>Main Content Area</main>
+</div>
+
+<footer>© 2026 All Rights Reserved</footer>
+
+</body>
+</html>

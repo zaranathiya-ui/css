@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Animation</title>
+<style>
+@keyframes move {
+    from { left: 0; }
+    to { left: 200px; }
+}
+.box {
+    width: 100px;
+    height: 100px;
+    background: green;
+    position: relative;
+    animation: move 3s infinite alternate;
+}
+</style>
+</head>
+<body>
+<div class="box"></div>
+</body>
+</html>
